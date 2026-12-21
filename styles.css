@@ -1,0 +1,94 @@
+*{
+  margin:0;
+  padding: 0;
+}
+
+.navbar{
+  background-color: red;
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 10vh;
+  top: 0;
+  position: sticky;
+}
+
+.navbar ul{
+  display: flex;
+}
+
+.navbar li{
+  margin: 12px;
+  padding: 5px;
+  list-style: none;
+  font-size: 1.5rem;
+}
+
+li a{
+  text-decoration: none;
+}
+
+.welcome{
+  background-color: rgb(42, 41, 41);
+  color: rgb(221, 218, 218);
+  height: 100vh;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.welcome-text{
+  padding-top: 40vh;
+}
+
+.project-header{
+  text-align: center;
+  margin-left: 5%;
+  padding: 5%;
+}
+
+.project-grid{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.project{
+  margin: 5%;
+}
+
+.project-title{
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.profile{
+  background-color: rgb(42, 41, 41);
+  color: rgb(221, 218, 218);
+  height: 100vh;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.profile-text{
+    padding-top: 30vh;
+}
+
+.profile-links li{
+  margin: 12px;
+  list-style: none;
+  font-size: 1.5rem;
+}
+
+.profile-links ul{
+  display: flex;
+  justify-content: center;
+  padding-top: 5px;
+}
+
+
+@media sceen and (max-width: 300px){
+  
+}
